@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Signup Page</title>
+</head>
+<body>
+
+<h1>Welcome to Game</h1>
+
+<form action="otp.html">
+  <input type="text" placeholder="Username" required><br><br>
+  <input type="email" placeholder="Email" required><br><br>
+  <input type="password" placeholder="Password" required><br><br>
+
+  <label>
+    <input type="checkbox" required> I agree to terms
+  </label><br><br>
+
+  <button type="submit">Next</button>
+</form>
+
+</body>
+</html>
