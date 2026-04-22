@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>OTP code</title>
+</head>
+<body>
+
+<h1>Enter OTP</h1>
+
+<input type="text" placeholder="Enter OTP"><br><br>
+
+<button onclick="verify()">Submit</button>
+
+<script>
+function verify(){
+  alert("Account Created Successfully!");
+  window.location.href = "index.html";
+}
+</script>
+
+</body>
+</html>
